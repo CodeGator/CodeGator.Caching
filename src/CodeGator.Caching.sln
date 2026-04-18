@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11709.129 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "99. Tests", "99. Tests", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeGator.Caching", "CodeGator.Caching\CodeGator.Caching.csproj", "{D63005F7-FD03-41AE-AC17-FD8572A07719}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CodeGator.Caching.UnitTests", "..\tests\CodeGator.Caching.UnitTests\CodeGator.Caching.UnitTests.csproj", "{30277106-D012-472D-9713-BE4E4F26D6D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D63005F7-FD03-41AE-AC17-FD8572A07719}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D63005F7-FD03-41AE-AC17-FD8572A07719}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D63005F7-FD03-41AE-AC17-FD8572A07719}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D63005F7-FD03-41AE-AC17-FD8572A07719}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30277106-D012-472D-9713-BE4E4F26D6D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30277106-D012-472D-9713-BE4E4F26D6D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30277106-D012-472D-9713-BE4E4F26D6D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30277106-D012-472D-9713-BE4E4F26D6D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{30277106-D012-472D-9713-BE4E4F26D6D3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EEC32BA8-889C-4B43-9C02-A0A4AA7DFE38}
+	EndGlobalSection
+EndGlobal
